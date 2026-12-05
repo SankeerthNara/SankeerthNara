@@ -10,7 +10,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASankeerthNara&type=pullrequests"><b>all merged prs</b></a>
 </p>
 
-Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vision** (metric distance for robot grasping on a Snapdragon NPU) and contribute to open source, with **36 merged pull requests in 19 external repositories**, including Microsoft, Mozilla and Google.
+Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vision** (metric distance for robot grasping on a Snapdragon NPU) and contribute to open source, with **37 merged pull requests in 20 external repositories**, including Microsoft, Mozilla and Google.
 
 ## Selected work
 
@@ -29,13 +29,22 @@ Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vi
 
 ## Open source
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="36 merged pull requests across 19 external repositories"/></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="37 merged pull requests across 20 external repositories"/></p>
 <p align="center"><img src="assets/activity.svg" width="100%" alt="Merged pull requests per month"/></p>
 
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,178 · TypeScript</summary>
+<summary><b>opencv/opencv</b> · 1 merged · ★ 91,850 · C++</summary>
+
+> Open Source Computer Vision Library
+
+- [#30722](https://github.com/opencv/opencv/pull/30722) doc: depth map tutorial: compare StereoBM and StereoSGBM, convert disparity to depth <sub>2026-12-05</sub>
+
+</details>
+
+<details open>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,189 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -45,7 +54,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,089 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,084 · Swift</summary>
 
 > Firefox for iOS
 
@@ -56,8 +65,8 @@ Click a repository to see every merged pull request.
 
 </details>
 
-<details open>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,506 · Python</summary>
+<details>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,514 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -66,7 +75,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 5 merged · ★ 6,472 · C#</summary>
+<summary><b>microsoft/aspire</b> · 5 merged · ★ 6,474 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
@@ -79,7 +88,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,660 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,661 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -88,7 +97,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 534 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 535 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -220,4 +229,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-04</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-05</sub>

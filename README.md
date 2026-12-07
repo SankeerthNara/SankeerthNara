@@ -10,7 +10,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASankeerthNara&type=pullrequests"><b>all merged prs</b></a>
 </p>
 
-Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vision** (metric distance for robot grasping on a Snapdragon NPU) and contribute to open source, with **37 merged pull requests in 20 external repositories**, including Microsoft, Mozilla and Google.
+Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vision** (metric distance for robot grasping on a Snapdragon NPU) and contribute to open source, with **38 merged pull requests in 21 external repositories**, including Microsoft, Mozilla and Google.
 
 ## Selected work
 
@@ -29,13 +29,13 @@ Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vi
 
 ## Open source
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="37 merged pull requests across 20 external repositories"/></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="38 merged pull requests across 21 external repositories"/></p>
 <p align="center"><img src="assets/activity.svg" width="100%" alt="Merged pull requests per month"/></p>
 
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 1 merged · ★ 91,862 · C++</summary>
+<summary><b>opencv/opencv</b> · 1 merged · ★ 91,881 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -44,7 +44,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,200 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,208 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -54,7 +54,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,084 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,085 · Swift</summary>
 
 > Firefox for iOS
 
@@ -66,7 +66,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,518 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,522 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -75,7 +75,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 5 merged · ★ 6,477 · C#</summary>
+<summary><b>microsoft/aspire</b> · 5 merged · ★ 6,478 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
@@ -88,7 +88,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,662 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,663 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -97,7 +97,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 535 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 536 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -111,6 +111,15 @@ Click a repository to see every merged pull request.
 > Provides numerous sensor models designed to generate realistic data from simulation environments.
 
 - [#702](https://github.com/gazebosim/gz-sensors/pull/702) WideAngleCameraSensor: publish camera\_info that matches the lens <sub>2026-12-01</sub>
+
+</details>
+
+<details>
+<summary><b>gazebosim/gz-physics</b> · 1 merged · ★ 95 · C++</summary>
+
+> Abstract physics interface designed to support simulation and rapid development of robot applications.
+
+- [#1187](https://github.com/gazebosim/gz-physics/pull/1187) dartsim: return nullptr from GetWorld for unknown worlds <sub>2026-12-07</sub>
 
 </details>
 
@@ -229,4 +238,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-06</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-07</sub>

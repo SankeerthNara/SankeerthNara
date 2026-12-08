@@ -25,7 +25,7 @@ text{font-family:'Segoe UI', 'Inter', system-ui, -apple-system, sans-serif}
 <g><rect x="615.0" y="165.0" width="46.0" height="5.0" rx="5" fill="#f3f1ec" opacity="0.8" class="up" style="animation-delay:0.52s"/>
   <text x="638.0" y="157.0" fill="#9a978f" font-size="12" text-anchor="middle" class="rise" style="animation-delay:0.9199999999999999s">1</text>
   <text x="638.0" y="194" fill="#9a978f" font-size="12" text-anchor="middle">nov</text></g>
-<g><rect x="747.0" y="155.0" width="46.0" height="15.0" rx="5" fill="#f3f1ec" opacity="0.8" class="up" style="animation-delay:0.6000000000000001s"/>
-  <text x="770.0" y="147.0" fill="#9a978f" font-size="12" text-anchor="middle" class="rise" style="animation-delay:1s">3</text>
+<g><rect x="747.0" y="150.0" width="46.0" height="20.0" rx="5" fill="#f3f1ec" opacity="0.8" class="up" style="animation-delay:0.6000000000000001s"/>
+  <text x="770.0" y="142.0" fill="#9a978f" font-size="12" text-anchor="middle" class="rise" style="animation-delay:1s">4</text>
   <text x="770.0" y="194" fill="#9a978f" font-size="12" text-anchor="middle">dec</text></g>
 </svg>

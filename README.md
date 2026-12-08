@@ -10,7 +10,7 @@
   <a href="https://github.com/search?q=is%3Apr+is%3Amerged+author%3ASankeerthNara&type=pullrequests"><b>all merged prs</b></a>
 </p>
 
-Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vision** (metric distance for robot grasping on a Snapdragon NPU) and contribute to open source, with **38 merged pull requests in 21 external repositories**, including Microsoft, Mozilla and Google.
+Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vision** (metric distance for robot grasping on a Snapdragon NPU) and contribute to open source, with **39 merged pull requests in 21 external repositories**, including Microsoft, Mozilla and Google.
 
 ## Selected work
 
@@ -29,13 +29,13 @@ Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vi
 
 ## Open source
 
-<p align="center"><img src="assets/stats.svg" width="100%" alt="38 merged pull requests across 21 external repositories"/></p>
+<p align="center"><img src="assets/stats.svg" width="100%" alt="39 merged pull requests across 21 external repositories"/></p>
 <p align="center"><img src="assets/activity.svg" width="100%" alt="Merged pull requests per month"/></p>
 
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 1 merged · ★ 91,881 · C++</summary>
+<summary><b>opencv/opencv</b> · 1 merged · ★ 91,898 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -44,7 +44,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,208 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,213 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -54,7 +54,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,085 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,083 · Swift</summary>
 
 > Firefox for iOS
 
@@ -66,7 +66,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,522 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,531 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -75,10 +75,11 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 5 merged · ★ 6,478 · C#</summary>
+<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,478 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
+- [#20111](https://github.com/microsoft/aspire/pull/20111) Hide "Add Aspire to this workspace" when every folder already has an AppHost <sub>2026-12-08</sub>
 - [#20112](https://github.com/microsoft/aspire/pull/20112) Fix VS Code extension re-adding nonexistent configured AppHost path <sub>2026-10-12</sub>
 - [#19608](https://github.com/microsoft/aspire/pull/19608) Add trusted fast path for extension release PRs <sub>2026-08-25</sub>
 - [#19541](https://github.com/microsoft/aspire/pull/19541) Prompt for an AppHost when a directory launch is ambiguous <sub>2026-08-21</sub>
@@ -97,7 +98,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 536 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 537 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -238,4 +239,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-07</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-08</sub>

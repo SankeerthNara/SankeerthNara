@@ -35,7 +35,7 @@ Second-year CSE student at **IIIT Hyderabad**. I work on **on-device computer vi
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 1 merged · ★ 91,898 · C++</summary>
+<summary><b>opencv/opencv</b> · 1 merged · ★ 91,933 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -44,7 +44,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,213 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,219 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -54,7 +54,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,083 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,085 · Swift</summary>
 
 > Firefox for iOS
 
@@ -66,7 +66,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,531 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,539 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -75,7 +75,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,478 · C#</summary>
+<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,482 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
@@ -89,7 +89,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,663 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,667 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -98,7 +98,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 537 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 538 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -239,4 +239,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-08</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-09</sub>

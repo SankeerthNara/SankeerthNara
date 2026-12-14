@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,044 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,049 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,248 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,251 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,550 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,552 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -76,7 +76,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,490 · C#</summary>
+<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,491 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,679 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,680 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 

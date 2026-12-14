@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,015 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,044 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,240 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,248 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,548 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,550 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,678 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,679 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -108,7 +108,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 541 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 544 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -135,22 +135,22 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>7-Blocks/Kepler</b> · 3 merged · ★ 92 · TypeScript</summary>
+<summary><b>OpenRailAssociation/netzgrafik-editor-frontend</b> · 1 merged · ★ 92 · TypeScript</summary>
+
+> The Netzgrafik-Editor is a powerful software that enables the creation, modification, and analysis of regular-interval timetable.  
+
+- [#1239](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1239) Show language selector in standalone mode <sub>2026-08-18</sub>
+
+</details>
+
+<details>
+<summary><b>7-Blocks/Kepler</b> · 3 merged · ★ 91 · TypeScript</summary>
 
 > Kepler is an AI-powered Orbital Intelligence Platform designed to monitor satellites, track space debris, predict collision risks, and generate autonomous avoidance recommendations.
 
 - [#142](https://github.com/7-Blocks/Kepler/pull/142) feat(satellites): add interactive spotlight effect for hover/select <sub>2026-07-26</sub>
 - [#119](https://github.com/7-Blocks/Kepler/pull/119) feat: add global keyboard shortcut system <sub>2026-07-22</sub>
 - [#47](https://github.com/7-Blocks/Kepler/pull/47) feat: add custom 404 not found page <sub>2026-07-16</sub>
-
-</details>
-
-<details>
-<summary><b>OpenRailAssociation/netzgrafik-editor-frontend</b> · 1 merged · ★ 92 · TypeScript</summary>
-
-> The Netzgrafik-Editor is a powerful software that enables the creation, modification, and analysis of regular-interval timetable.  
-
-- [#1239](https://github.com/OpenRailAssociation/netzgrafik-editor-frontend/pull/1239) Show language selector in standalone mode <sub>2026-08-18</sub>
 
 </details>
 
@@ -249,4 +249,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-13</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-14</sub>

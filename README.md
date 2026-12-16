@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,060 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,061 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,260 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,273 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,555 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,559 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -76,7 +76,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,495 · C#</summary>
+<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,493 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,684 · Python</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,686 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -135,7 +135,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>OpenRailAssociation/netzgrafik-editor-frontend</b> · 1 merged · ★ 92 · TypeScript</summary>
+<summary><b>OpenRailAssociation/netzgrafik-editor-frontend</b> · 1 merged · ★ 93 · TypeScript</summary>
 
 > The Netzgrafik-Editor is a powerful software that enables the creation, modification, and analysis of regular-interval timetable.  
 
@@ -249,4 +249,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-15</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-16</sub>

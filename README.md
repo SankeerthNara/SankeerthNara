@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,093 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,103 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,287 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,293 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -55,7 +55,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,088 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,087 · Swift</summary>
 
 > Firefox for iOS
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,562 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,565 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -76,7 +76,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,498 · C#</summary>
+<summary><b>microsoft/aspire</b> · 6 merged · ★ 6,497 · C#</summary>
 
 > Aspire is the tool for code-first, extensible, observable dev and deploy.
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,698 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,699 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -108,7 +108,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 545 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 547 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -126,7 +126,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>gazebosim/gz-physics</b> · 1 merged · ★ 96 · C++</summary>
+<summary><b>gazebosim/gz-physics</b> · 1 merged · ★ 97 · C++</summary>
 
 > Abstract physics interface designed to support simulation and rapid development of robot applications.
 
@@ -249,4 +249,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-18</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-19</sub>

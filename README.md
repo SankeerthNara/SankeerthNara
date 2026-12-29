@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,222 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,248 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,344 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,355 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -55,7 +55,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,091 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,092 · Swift</summary>
 
 > Firefox for iOS
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,588 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,592 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,717 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,718 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -99,7 +99,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>opencv/opencv_extra</b> · 1 merged · ★ 979</summary>
+<summary><b>opencv/opencv_extra</b> · 1 merged · ★ 980</summary>
 
 > OpenCV extra data
 
@@ -108,7 +108,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 552 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 555 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -256,4 +256,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-28</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-29</sub>

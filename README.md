@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,248 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,305 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,355 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,361 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -55,7 +55,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,092 · Swift</summary>
+<summary><b>mozilla-mobile/firefox-ios</b> · 4 merged · ★ 13,093 · Swift</summary>
 
 > Firefox for iOS
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,592 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,596 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,718 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,720 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -108,7 +108,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>google/xrblocks</b> · 1 merged · ★ 555 · TypeScript</summary>
+<summary><b>google/xrblocks</b> · 1 merged · ★ 557 · TypeScript</summary>
 
 > XR Blocks is a lightweight WebXR + AI library for rapidly prototyping advanced AI + XR experiences.
 
@@ -117,7 +117,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>gazebosim/gz-sensors</b> · 1 merged · ★ 180 · C++</summary>
+<summary><b>gazebosim/gz-sensors</b> · 1 merged · ★ 179 · C++</summary>
 
 > Provides numerous sensor models designed to generate realistic data from simulation environments.
 
@@ -126,7 +126,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>gazebosim/gz-physics</b> · 1 merged · ★ 98 · C++</summary>
+<summary><b>gazebosim/gz-physics</b> · 1 merged · ★ 99 · C++</summary>
 
 > Abstract physics interface designed to support simulation and rapid development of robot applications.
 
@@ -205,7 +205,7 @@ Click a repository to see every merged pull request.
 <details>
 <summary><b>Elladriel80/Aratea</b> · 1 merged · ★ 1 · Python</summary>
 
-> Open-source DAO trading Kalshi weather markets to fund parametric climate coverage. Phase 1 live on Arbitrum Sepolia. Contributors welcome.
+> An international mutual against weather risks. In testing, no real money. / Une mutuelle internationale contre les risques météo. En test, sans argent réel.
 
 - [#205](https://github.com/Elladriel80/Aratea/pull/205) docs(predictor): fix stale Structure block and document production en… <sub>2026-09-08</sub>
 
@@ -256,4 +256,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2026-12-29</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2026-12-30</sub>

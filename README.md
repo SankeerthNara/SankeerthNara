@@ -35,7 +35,7 @@ I'm **Sankeerth Nara** (Nara Lakshmi Sankeerth), a second-year CSE student at **
 Click a repository to see every merged pull request.
 
 <details open>
-<summary><b>opencv/opencv</b> · 2 merged · ★ 92,422 · C++</summary>
+<summary><b>opencv/opencv</b> · 2 merged · ★ 92,478 · C++</summary>
 
 > Open Source Computer Vision Library
 
@@ -45,7 +45,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details open>
-<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,381 · TypeScript</summary>
+<summary><b>Termix-SSH/Termix</b> · 2 merged · ★ 16,389 · TypeScript</summary>
 
 > Self-hosted, plugin-based server management.
 
@@ -67,7 +67,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>kornia/kornia</b> · 1 merged · ★ 12,600 · Python</summary>
+<summary><b>kornia/kornia</b> · 1 merged · ★ 12,601 · Python</summary>
 
 > 🐍 Geometric Computer Vision Library for Spatial AI
 
@@ -90,7 +90,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,722 · PowerShell</summary>
+<summary><b>microsoft/hve-core</b> · 1 merged · ★ 1,721 · PowerShell</summary>
 
 > A refined collection of Hypervelocity Engineering components (instructions, prompts, agents, and skills) to start your project off right, or upgrade your existing projects to get the most out of GitHub Copilot
 
@@ -99,7 +99,7 @@ Click a repository to see every merged pull request.
 </details>
 
 <details>
-<summary><b>opencv/opencv_extra</b> · 1 merged · ★ 980</summary>
+<summary><b>opencv/opencv_extra</b> · 1 merged · ★ 981</summary>
 
 > OpenCV extra data
 
@@ -256,4 +256,4 @@ Click a repository to see every merged pull request.
 
 `Python` `C` `C++` `TypeScript` `Kotlin` `PyTorch` `OpenCV` `YOLO / SAM` `Qualcomm QNN` `FastAPI` `Next.js` `React` `MongoDB` `PostgreSQL` `Linux` `GitHub Actions`
 
-<sub>Refreshed daily by a GitHub Action · last update 2027-01-01</sub>
+<sub>Refreshed daily by a GitHub Action · last update 2027-01-02</sub>
